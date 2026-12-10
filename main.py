@@ -1135,7 +1135,7 @@ def run_web_server(port: int = 15705):
     try:
         socketserver.TCPServer.allow_reuse_address = True
         with socketserver.TCPServer(("", port), QuietHTTPRequestHandler) as httpd:
-            logger.info(f"Web-сервер запущен: http://78.154.103.28:{port}/anivox_report.html")
+            logger.info(f"Web-сервер запущен: https://myhub-yhxu.onrender.com/anivox_report.html")
             httpd.serve_forever()
     except Exception as e:
         logger.error(f"Ошибка запуска Web-сервера: {e}")
