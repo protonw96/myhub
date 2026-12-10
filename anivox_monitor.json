@@ -1,4 +1,4 @@
-
+{
   "panel": {
     "chat_id": "8429993849",
     "message_id": 5184,
@@ -15,3 +15,300 @@
   "allowed_users": [
     "8429993849"
   ],
+  "anime_cache": {
+    "Восхождение в тени!": {
+      "genres": [
+        "Комедия",
+        "Экшен",
+        "Фэнтези"
+      ],
+      "id": "48316"
+    },
+    "Да, я паук, и что же?": {
+      "genres": [
+        "Комедия",
+        "Экшен",
+        "Приключения",
+        "Детектив",
+        "Фэнтези"
+      ],
+      "id": "37984"
+    }
+  },
+  "settings": {
+    "interval_minutes": 1,
+    "auto_cleanup_days": 0,
+    "notify_on_change": true,
+    "notify_on_online": true,
+    "notify_on_offline": true,
+    "notify_on_title": true,
+    "notify_on_errors": false,
+    "request_timeout": 20,
+    "min_request_gap_seconds": 5,
+    "quiet_enabled": false,
+    "quiet_start": 0,
+    "quiet_end": 8,
+    "daily_digest": false,
+    "digest_hour": 21,
+    "notify_on_watch": true,
+    "notify_on_level": true,
+    "notify_on_nick": true,
+    "notify_on_avatar": true,
+    "notify_on_new_title": true,
+    "notify_on_session_end": true,
+    "notify_on_marathon": false,
+    "marathon_hours": 3,
+    "notify_on_return": true,
+    "notify_on_absent": true,
+    "absent_days": 7,
+    "notify_on_group": false,
+    "notify_on_episode": true,
+    "notify_on_other_dub": true,
+    "notify_on_outage": true,
+    "weekly_digest": false
+  },
+  "profiles": [
+    {
+      "url": "https://anivox.fun/profile/27788",
+      "profile_id": "27788",
+      "label": "",
+      "last_signature": "suharik|61|offline|",
+      "last_check": "2026-12-11T01:38:12+05:00",
+      "last_ok": true,
+      "last_error": "",
+      "last_status": "Был в сети: 5 ч. назад (20:30 Алматы)",
+      "avatar": "https://anistorage.su/posters/uploads/1781164215009-1000056691.jpg",
+      "nickname": "Suharik",
+      "last_level": "61",
+      "notify_enabled": true,
+      "last_active_ts": 1796916604.185,
+      "absent_alerted": false,
+      "marathon_start": 0.0
+    },
+    {
+      "url": "https://anivox.fun/profile/5766",
+      "profile_id": "5766",
+      "label": "",
+      "last_signature": "gg|75|offline|",
+      "last_check": "2026-12-11T01:38:12+05:00",
+      "last_ok": true,
+      "last_error": "",
+      "last_status": "Был в сети: 17 мин. назад (01:21 Алматы)",
+      "avatar": "https://anistorage.su/posters/uploads/avatar_5766_1793935722207.jpg",
+      "nickname": "GG",
+      "last_level": "75",
+      "notify_enabled": false,
+      "last_active_ts": 1796934264.5816872,
+      "absent_alerted": false,
+      "marathon_start": 0.0
+    },
+    {
+      "url": "https://anivox.fun/profile/56757",
+      "profile_id": "56757",
+      "label": "",
+      "last_signature": "bolvan188|9|offline|",
+      "last_check": "2026-12-11T01:38:13+05:00",
+      "last_ok": true,
+      "last_error": "",
+      "last_status": "Был в сети: 7 дн. назад (20:33 Алматы)",
+      "avatar": "https://anistorage.su/posters/uploads/default.jpg",
+      "nickname": "Bolvan188",
+      "last_level": "9",
+      "notify_enabled": true,
+      "last_active_ts": 1796312003.0,
+      "absent_alerted": true,
+      "marathon_start": 0.0
+    },
+    {
+      "url": "https://anivox.fun/profile/28790",
+      "profile_id": "28790",
+      "label": "",
+      "last_signature": "poky|34|offline|",
+      "last_check": "2026-12-11T01:38:14+05:00",
+      "last_ok": true,
+      "last_error": "",
+      "last_status": "Был в сети: 2 ч. назад (23:18 Алматы)",
+      "avatar": "https://anistorage.su/posters/uploads/avatar_28790_1791300621033.jpg",
+      "nickname": "poky",
+      "last_level": "34",
+      "notify_enabled": true,
+      "last_active_ts": 1796926688.441,
+      "absent_alerted": false,
+      "marathon_start": 0.0
+    },
+    {
+      "url": "https://anivox.fun/profile/59903",
+      "profile_id": "59903",
+      "label": "",
+      "last_signature": "дареми^^|18|watching:восхождение в тени!|восхождение в тени!",
+      "last_check": "2026-12-11T01:38:15+05:00",
+      "last_ok": true,
+      "last_error": "",
+      "last_status": "Смотрит: Восхождение в тени!",
+      "avatar": "https://lh3.googleusercontent.com/a/ACg8ocIkHrnT_oHlh-boArwLQlvKz89jpzJ_imLIK7iayDlGbabqR581=s96-c",
+      "nickname": "дареми^^",
+      "last_level": "18",
+      "notify_enabled": true,
+      "last_active_ts": 1796935095.0938659,
+      "absent_alerted": false,
+      "marathon_start": 0.0
+    }
+  ],
+  "history": {
+    "5677": [
+      {
+        "checked_at": "2026-12-11T01:12:57+05:00",
+        "ok": true,
+        "nickname": "Ардан Ванчиков",
+        "level": "1",
+        "presence": "Был в сети: 410 дн. назад (20:29 Алматы)",
+        "title": "",
+        "signature": "ардан ванчиков|1|offline|",
+        "changes": [
+          "новый профиль"
+        ],
+        "error": ""
+      }
+    ],
+    "27788": [
+      {
+        "checked_at": "2026-12-11T01:13:14+05:00",
+        "ok": true,
+        "nickname": "Suharik",
+        "level": "61",
+        "presence": "Был в сети: 4 ч. назад (20:30 Алматы)",
+        "title": "",
+        "signature": "suharik|61|offline|",
+        "changes": [
+          "новый профиль"
+        ],
+        "error": ""
+      }
+    ],
+    "5766": [
+      {
+        "checked_at": "2026-12-11T01:13:30+05:00",
+        "ok": true,
+        "nickname": "GG",
+        "level": "75",
+        "presence": "Был в сети: 1 ч. назад (23:17 Алматы)",
+        "title": "",
+        "signature": "gg|75|offline|",
+        "changes": [
+          "новый профиль"
+        ],
+        "error": ""
+      },
+      {
+        "checked_at": "2026-12-11T01:14:47+05:00",
+        "ok": true,
+        "nickname": "GG",
+        "level": "75",
+        "presence": "Онлайн",
+        "title": "",
+        "signature": "gg|75|online|",
+        "changes": [
+          "статус"
+        ],
+        "error": ""
+      },
+      {
+        "checked_at": "2026-12-11T01:18:01+05:00",
+        "ok": true,
+        "nickname": "GG",
+        "level": "75",
+        "presence": "Был в сети: только что (01:17 Алматы)",
+        "title": "",
+        "signature": "gg|75|offline|",
+        "changes": [
+          "статус"
+        ],
+        "error": ""
+      },
+      {
+        "checked_at": "2026-12-11T01:20:10+05:00",
+        "ok": true,
+        "nickname": "GG",
+        "level": "75",
+        "presence": "Смотрит: Да, я паук, и что же?",
+        "title": "Да, я паук, и что же?",
+        "signature": "gg|75|watching:да, я паук, и что же?|да, я паук, и что же?",
+        "changes": [
+          "статус"
+        ],
+        "error": ""
+      },
+      {
+        "checked_at": "2026-12-11T01:24:24+05:00",
+        "ok": true,
+        "nickname": "GG",
+        "level": "75",
+        "presence": "Онлайн",
+        "title": "",
+        "signature": "gg|75|online|",
+        "changes": [
+          "статус"
+        ],
+        "error": ""
+      },
+      {
+        "checked_at": "2026-12-11T01:25:27+05:00",
+        "ok": true,
+        "nickname": "GG",
+        "level": "75",
+        "presence": "Был в сети: 4 мин. назад (01:21 Алматы)",
+        "title": "",
+        "signature": "gg|75|offline|",
+        "changes": [
+          "статус"
+        ],
+        "error": ""
+      }
+    ],
+    "56757": [
+      {
+        "checked_at": "2026-12-11T01:14:48+05:00",
+        "ok": true,
+        "nickname": "Bolvan188",
+        "level": "9",
+        "presence": "Был в сети: 7 дн. назад (20:33 Алматы)",
+        "title": "",
+        "signature": "bolvan188|9|offline|",
+        "changes": [
+          "новый профиль"
+        ],
+        "error": ""
+      }
+    ],
+    "28790": [
+      {
+        "checked_at": "2026-12-11T01:14:52+05:00",
+        "ok": true,
+        "nickname": "poky",
+        "level": "34",
+        "presence": "Был в сети: 1 ч. назад (23:18 Алматы)",
+        "title": "",
+        "signature": "poky|34|offline|",
+        "changes": [
+          "новый профиль"
+        ],
+        "error": ""
+      }
+    ],
+    "59903": [
+      {
+        "checked_at": "2026-12-11T01:14:57+05:00",
+        "ok": true,
+        "nickname": "дареми^^",
+        "level": "18",
+        "presence": "Смотрит: Восхождение в тени!",
+        "title": "Восхождение в тени!",
+        "signature": "дареми^^|18|watching:восхождение в тени!|восхождение в тени!",
+        "changes": [
+          "новый профиль"
+        ],
+        "error": ""
+      }
+    ]
+  }
+}
